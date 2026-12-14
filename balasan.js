@@ -6,7 +6,7 @@ function generateBalasan(){
 
       // Update Experience
   document.getElementById("outBalasSimple").innerText =
-`Selamat ${waktu}.
+`Selamat ${waktu} Bapak/Ibu.
 Kami lakukan pengecekan dahulu pak. Mohon ditunggu. ~${ini}`;
 
     // Update Experience
