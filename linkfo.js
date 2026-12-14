@@ -9,7 +9,7 @@ function generateFO() {
   if (statusFO.value === 'up') {
 
     outFO.innerText =
-`Selamat ${w}, 
+`Selamat ${w} Bapak/Ibu, 
 
 Kami informasikan untuk link FO sudah kembali normal dan dalam monitoring kami. Untuk koneksi internet dapat dicoba kembali. 
 
@@ -20,7 +20,7 @@ Terima kasih.
 
     // TEMPLATE DASAR
     let t =
-`Selamat ${w}, 
+`Selamat ${w} Bapak/Ibu, 
     
 Kami informasikan bahwa saat ini terdapat kendala link FO pada ${nama_FO.value}.`;
 
